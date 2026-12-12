@@ -3,4 +3,4 @@
 # login flow is started and no environment variable is required.
 - insert:
     - id: llm-quwork
-      name: dsh-connect-quwork
+      name: '@zjk01/dsh-connect-quwork'
