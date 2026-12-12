@@ -2,7 +2,7 @@
   "name": "@zjk01/dsh-connect-quwork",
   "displayName": "DSH Connect QuWork",
   "description": "把本机已登录的 QuWork 客户端的模型接入 DeepSeek Harness：零配置读取本地登录态、直连 QuWork 网关、动态模型目录，并显示积分余额 — bring QuWork models into DSH with zero configuration, a dynamic model catalog and a points balance.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "license": "MIT",
   "private": false,
   "publishConfig": {
