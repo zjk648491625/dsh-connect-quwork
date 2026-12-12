@@ -43,7 +43,8 @@
     "deepseek-harness",
     "quwork",
     "model-provider",
-    "points"
+    "points",
+    "cordis"
   ],
   "peerDependencies": {
     "@deepseek-ai/cordis": ">=4.0.4 <5.0.0",
@@ -65,5 +66,13 @@
         "@deepseek-ai/dsh-client-locale"
       ]
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zjk648491625/dsh-connect-quwork.git"
+  },
+  "homepage": "https://github.com/zjk648491625/dsh-connect-quwork#readme",
+  "bugs": {
+    "url": "https://github.com/zjk648491625/dsh-connect-quwork/issues"
   }
 }
