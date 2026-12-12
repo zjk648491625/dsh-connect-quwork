@@ -27,11 +27,7 @@ dsh plugin install file:D:/path/to/dsh-connect-quwork
 或在 profile 的 `package.json` 里把依赖指到本地目录：
 
 ```json
-{
-  "dependencies": {
-    "dsh-connect-quwork": "file:../../../插件/dsh-connect-quwork"
-  }
-}
+npx dsh plugin add @zjk01/dsh-connect-quwork
 ```
 
 装好后在插件管理器里启用 `include:llm-quwork`，然后刷新页面（浏览器按一次 `Ctrl+R`）。

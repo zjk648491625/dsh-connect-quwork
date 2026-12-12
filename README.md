@@ -27,11 +27,7 @@ dsh plugin install file:D:/path/to/dsh-connect-quwork
 Or point a profile's `package.json` at the directory:
 
 ```json
-{
-  "dependencies": {
-    "dsh-connect-quwork": "file:../../../插件/dsh-connect-quwork"
-  }
-}
+npx dsh plugin add @zjk01/dsh-connect-quwork
 ```
 
 Then enable `include:llm-quwork` in the plugin manager and refresh the page (press `Ctrl+R` once).
