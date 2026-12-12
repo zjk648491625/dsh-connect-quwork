@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "QuWork",
+    "description": "把本机已登录的 QuWork 客户端的模型接入 DeepSeek Harness：动态模型目录、积分余额，以及输入框里的积分读数。"
+  }
+}

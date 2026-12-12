@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="QuWork">
+  <defs>
+    <linearGradient id="qw" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5686fe"/>
+      <stop offset="1" stop-color="#2ea44f"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#qw)"/>
+  <circle cx="30" cy="30" r="14" fill="none" stroke="#fff" stroke-width="4"/>
+  <path d="M38 38l9 9" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M18 47h16" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+</svg>

@@ -1,0 +1,6 @@
+# Register the QuWork provider without changing the profile's default model.
+# The plugin reuses the QuWork desktop client's existing sign-in; no separate
+# login flow is started and no environment variable is required.
+- insert:
+    - id: llm-quwork
+      name: dsh-connect-quwork
