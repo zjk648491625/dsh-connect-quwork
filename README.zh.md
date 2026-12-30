@@ -10,6 +10,7 @@
 | --- | --- |
 | 模型目录 | 从客户端缓存读 13 个对话模型，再用网关 `/v1/models` 校正可用性；网关不可达时回退本地目录，插件照常可用 |
 | 模型接入 | 以 provider id `quwork` 注册，走标准 `openai-completions`，支持推理模型与 tools |
+| 图片输入 | 模型按 `multimodal` 声明 `input: ["text","image"]`；宿主附件服务经 `resolveAttachments` / `resolveImageAccess`（惰性读取）透传给 PiAiAdapter，图片经标准 OpenAI 多模态内容发给 QuWork 网关 |
 | 积分余额 | 显示 `points_entitlement.total_points`、额度与请求次数 |
 | 每日签到 | 走 QuWork 账号接口领取每日积分，已有的签到会被识别成幂等而不是报错 |
 | 输入框积分 | 当前会话选中 QuWork 模型时，输入框右侧出现积分胶囊，点开是账号与余额卡片 |

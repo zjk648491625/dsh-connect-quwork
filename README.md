@@ -10,6 +10,7 @@ Bring the models of the **locally signed-in QuWork client** into DeepSeek Harnes
 | --- | --- |
 | Model catalog | The 13 chat models from the client cache, reconciled against the gateway's `/v1/models`; when the gateway is unreachable it falls back to the local catalog and the plugin still works |
 | Model access | Registered as provider `quwork` over standard `openai-completions`, with reasoning models and tools |
+| Image input | Models with `multimodal` declare `input: ["text","image"]`; the host attachment service is passed to PiAiAdapter lazily via `resolveAttachments` / `resolveImageAccess`, and images travel to the QuWork gateway as standard OpenAI multimodal content |
 | Points balance | `points_entitlement.total_points`, the quota, and the request count |
 | Daily check-in | Claims the daily points through the QuWork account API; an already-claimed day is treated as idempotent, not as a failure |
 | Composer points | When the session is on a QuWork model, a points pill appears beside the composer; it opens a card with the account and the balance |
